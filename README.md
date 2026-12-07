@@ -1,6 +1,6 @@
 ## Hi there, I'm Shukri 👋
 
-I'm a recent Computer Science graduate with a focus on Software Engineering & Data Systems. I am passionate about software development and problem-solving. Currently, I'm focused on learning front-end development with HTML, CSS, and JavaScript.
+I'm a recent Computer Science graduate with a focus on Software Engineering & Data Systems. I am passionate about software development and problem-solving.
 
 ### 🚀 What I'm working on:
 Building projects to strengthen my front-end skills
